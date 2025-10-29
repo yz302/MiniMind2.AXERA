@@ -1,5 +1,5 @@
 ./main_ax650 \
---system_prompt "You are MinMind2, created by yz. You are a helpful assistant." \
+--system_prompt "You are MinMind2, created by alibaba. You are a helpful assistant." \
 --template_filename_axmodel "minimind2-ax650/llama_p128_l%d_together.axmodel" \
 --axmodel_num 16 \
 --url_tokenizer_model "http://127.0.0.1:12345" \

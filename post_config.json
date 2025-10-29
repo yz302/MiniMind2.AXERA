@@ -2,13 +2,13 @@
     "enable_temperature" : false,
     "temperature" : 0.9,
     
-    "enable_repetition_penalty" : false,
+    "enable_repetition_penalty" : true,
     "repetition_penalty" : 1.2,
     "penalty_window" : 20,
 
-    "enable_top_p_sampling" : false,
+    "enable_top_p_sampling" : true,
     "top_p" : 0.8,
 
     "enable_top_k_sampling" : true,
-    "top_k" : 1
+    "top_k" : 10
 }
